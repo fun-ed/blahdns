@@ -1,0 +1,16 @@
+! Title: BlahDNS AI agent telemetry
+! Description: Exact DNS rules for reviewed AI coding agent analytics, telemetry and crash reporting endpoints.
+! Last reviewed: 2026-12-29
+! Evidence and scope: https://github.com/fun-ed/blahdns/blob/master/hosts/ai-agent-telemetry.md
+|copilot-telemetry.githubusercontent.com|
+|data.charm.land|
+|evs.grdt.augmentcode.com|
+|metrics.cursor.sh|
+|prod.eu-central-1.telemetry.desktop.kiro.dev|
+|prod.us-east-1.telemetry.desktop.kiro.dev|
+|prod.us-east-1.telemetry.kiro.aws.dev|
+|telemetry.eu-central-1.kiro.dev|
+|telemetry.individual.githubcopilot.com|
+|telemetry.us-east-1.kiro.dev|
+|telemetry.us-gov-east-1.kiro.dev|
+|telemetry.us-gov-west-1.kiro.dev|
