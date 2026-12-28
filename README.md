@@ -80,6 +80,26 @@ The DoT, DoH and DoQ endpoints are also reachable over the [Yggdrasil network](c
 
 A legitimate DNS negative response may return NXDOMAIN or NODATA. DNSSEC validation failures and unresolved resolution errors return SERVFAIL. See the [FAQ](FAQ.md#dns-response-status) for troubleshooting.
 
+## Filter list generation and releases
+
+BlahDNS runs a daily filter-list build using Python and a small shell entry point. Full and Lite use independently curated source sets. The build retrieves sources over HTTPS, checks accepted cached content when conditional requests are available, normalizes DNS rules, applies namespace and allowlist policy, and validates the resulting artifacts before release.
+
+```mermaid
+flowchart TD
+  S[Configured filter sources] --> F[HTTPS fetch and accepted cache]
+  F --> P[Parse, normalize and apply policy]
+  P --> B[Full and Lite build]
+  B --> V[Format, count and SHA-256 validation]
+  V --> U[Upload and verify list files]
+  U --> C[Refresh CDN cache]
+  C --> M[Publish checksums, manifest and index]
+  M --> L[Public list subscriptions]
+```
+
+The release contains 19 data artifacts and three metadata objects. The [manifest](https://oooo.b-cdn.net/blahdns/manifest.json) describes the validated build, source attribution, rule counts, artifact sizes and SHA-256 hashes. The [index](https://oooo.b-cdn.net/blahdns/index.json) contains the same metadata. [SHA256SUMS](https://oooo.b-cdn.net/blahdns/SHA256SUMS) uses the stable public filenames. Each CDN object is updated individually. Clients downloading several files should verify checksums and retry when versions differ during a release.
+
+See the [filter list formats and subscriptions](hosts/README.md). The [AI agent telemetry blocklist](hosts/ai-agent-telemetry.md) is also available as a separate exact-host subscription with documented evidence and scope.
+
 ## Config file / Client
 * Collection of blocklist use in BlahDNS: [Source](https://github.com/fun-ed/blahdns/raw/master/hosts/source.txt) 
 * Yggdrasil IPv6 Network: [Setup guide](https://github.com/fun-ed/blahdns/blob/master/client-conf/yggdrasil.md)
