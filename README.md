@@ -38,7 +38,7 @@ Config: [HERE for more details](https://github.com/fun-ed/blahdns/tree/master/se
 
 ## Server architecture
 
-Every public resolver (Germany, Singapore) runs the same stack:
+Both public resolvers (Germany and Singapore) run the following stack. The four-provider security policy has been active since 2026-12-28.
 
 ```mermaid
 flowchart LR
@@ -50,7 +50,9 @@ flowchart LR
   DD --> F[Filtering layer<br/>blocklists + allowlists]
   RD --> F
   ED --> F
-  F --> K[Knot Resolver]
+  F -->|Pass| P[RouteDNS security policy]
+  P -->|Independent reference| K[Knot Resolver]
+  P -->|Authenticated DoT| S[Security DNS providers]
   K -->|recursion + DNSSEC| ICANN[(ICANN DNS)]
   K --> ON[OpenNIC TLDs]
   K --> AL[Alfis TLDs<br/>.ygg .anon ...]
@@ -63,7 +65,8 @@ flowchart LR
 | | [RouteDNS](https://github.com/folbricht/routedns) | DNS over DTLS on 853/udp |
 | | [encrypted-dns-server](https://github.com/DNSCrypt/encrypted-dns-server) | DNSCrypt v2 on 8443 tcp/udp |
 | Filtering layer | blocklists + allowlists | Blocks trackers, ads, malware and phishing using the lists in [hosts/source.txt](hosts/source.txt) plus our own black/whitelists. Blocked names answer `0.0.0.0` / `::`. No query log |
-| Recursive resolver | [Knot Resolver](https://github.com/CZ-NIC/knot-resolver) | Full recursion with DNSSEC validation, no ECS. Special zones below |
+| Security policy | [RouteDNS](https://github.com/folbricht/routedns) | Four independent security DNS providers. Any confirmed security block wins. All four must agree with the independent reference before a normal answer is returned. Uncertain responses return SERVFAIL |
+| Recursive resolver | [Knot Resolver](https://github.com/CZ-NIC/knot-resolver) | Independent recursion with DNSSEC validation, no ECS. Special zones below |
 
 Special zones in the resolver:
 
@@ -72,6 +75,40 @@ Special zones in the resolver:
 * **`.eth` (ENS)**: every `.eth` name resolves (A/AAAA only) to the BlahDNS ENS gateway. The gateway reads the name's ENS content hash from Ethereum and serves the IPFS site over **plain HTTP only**: no public CA issues certificates for `.eth`, so `https://<name>.eth` is refused, and there is no HTTPS mirror under `blahdns.com`. Built on eth.limo's open-source [dweb-proxy-api](https://github.com/ethlimo/dweb-proxy-api) and IPFS [Rainbow](https://github.com/ipfs/rainbow). Example: http://matoken.eth/. Browser setup: [client-conf/eth.md](client-conf/eth.md).
 
 The DoT, DoH and DoQ endpoints are also reachable over the [Yggdrasil network](client-conf/yggdrasil.md).
+
+### Proposed architecture for lower resource use
+
+This design is under evaluation. The filtering layer checks local rules first. RouteDNS uses one security DNS provider in the normal path, with bounded failover on errors and independent Knot Resolver validation when a response is ambiguous.
+
+```mermaid
+flowchart TD
+  C[Client] -->|DoT, DoH, DoQ| D[dnsdist: rate limit and packet cache]
+  C -->|DTLS| DT[RouteDNS DTLS]
+  C -->|DNSCrypt| DC[encrypted-dns-server]
+  D -->|Rate limited| L[Drop or REFUSED]
+  D -->|Cache hit| R[DNS response]
+  D -->|Cache miss| F[Filtering layer]
+  DT --> F
+  DC --> F
+  F -->|Local block| B[Policy block]
+  F -->|Pass| P[RouteDNS]
+  P -->|Local or special zone| K[Knot Resolver]
+  K -->|Local or validated answer| R
+  P -->|Public name| S[Primary security DNS]
+  S --> V{Response classification}
+  V -->|Valid answer| R
+  V -->|Confirmed security block| B
+  V -->|DNSSEC failure| E[SERVFAIL]
+  V -->|Timeout or SERVFAIL| A[Alternative security DNS]
+  V -->|Ambiguous negative or empty answer| Q[Independent Knot validation]
+  A --> T{Final classification}
+  Q --> T
+  T -->|Valid answer| R
+  T -->|Confirmed security block| B
+  T -->|Unresolved| E
+```
+
+A valid DNS negative response is distinct from a security block. A timeout, SERVFAIL, or unexplained empty response triggers bounded recovery. DNSSEC validation failures remain SERVFAIL. The proposed design reduces upstream queries in the normal path, with less coverage than checking all four providers on every uncached query.
 
 ## Config file / Client
 * Collection of blocklist use in BlahDNS: [Source](https://github.com/fun-ed/blahdns/raw/master/hosts/source.txt) 
