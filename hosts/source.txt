@@ -1,34 +1,46 @@
-# Last update 2025-10-07
+# Last verified 2026-12-28
+# Full and Lite are independent profiles. This inventory lists public sources only.
+# Private operator-managed inputs and subscriptions are omitted.
 
-# Allowlist
-https://raw.githubusercontent.com/217heidai/adblockfilters/refs/heads/main/rules/white.txt
-https://raw.githubusercontent.com/hl2guide/Filterlist-for-AdGuard/master/filter_whitelist.txt
+# Generator blocklists: Full and Lite
+https://raw.githubusercontent.com/neodevpro/neodevhost/master/ownblocklist
+# Local block overrides (no public source URL)
 
-# Blocklist
-## General
-https://abp.oisd.nl
-https://raw.githubusercontent.com/AssoEchap/stalkerware-indicators/master/generated/quad9_blocklist.txt
+# Generator blocklists: Full only
+https://raw.githubusercontent.com/Cats-Team/AdRules/main/dns.txt
+https://abp.oisd.nl/basic
+https://raw.githubusercontent.com/r-a-y/mobile-hosts/master/EasyPrivacyCNAME.txt
+https://raw.githubusercontent.com/r-a-y/mobile-hosts/master/AdguardCNAME.txt
+https://raw.githubusercontent.com/StevenBlack/hosts/master/alternates/fakenews-gambling/hosts
+https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/BanProgramAD.list
+https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/tif.mini.txt
+https://codeberg.org/jcoscia/evasive-ads-blocklist/raw/branch/main/adcash.txt
+
+# Generator blocklists: Lite only
+https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/light-onlydomains.txt
+
+# Generator allowlists: Full and Lite
+https://raw.githubusercontent.com/neodevpro/neodevhost/master/ownallowlist
+# Local allow overrides (no public source URL)
+
+# Additional enabled blocklist subscriptions on public resolvers (outside the generator)
 https://raw.githubusercontent.com/crazy-max/WindowsSpyBlocker/master/data/hosts/spy.txt
 https://raw.githubusercontent.com/Perflyst/PiHoleBlocklist/master/android-tracking.txt
 https://raw.githubusercontent.com/Perflyst/PiHoleBlocklist/master/SmartTV.txt
-https://raw.githubusercontent.com/jdlingyu/ad-wars/master/hosts
-https://raw.githubusercontent.com/jerryn70/GoodbyeAds/master/Hosts/GoodbyeAds.txt
-https://raw.githubusercontent.com/jerryn70/GoodbyeAds/master/Extension/GoodbyeAds-LeEco-Extension.txt
-https://raw.githubusercontent.com/jerryn70/GoodbyeAds/master/Extension/GoodbyeAds-Spotify-AdBlock.txt
-https://raw.githubusercontent.com/r-a-y/mobile-hosts/master/AdguardMobileSpyware.txt
-https://raw.githubusercontent.com/Cats-Team/AdRules/refs/heads/main/dns.txt
-https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/hosts/pro.txt
-https://hostfiles.frogeye.fr/multiparty-only-trackers.txt
-https://badmojr.github.io/1Hosts/Lite/adblock.txt
-http://npc.0am.jp/hosts.php?dl=1
-https://warui.intaa.net/adhosts/hosts.txt
-https://raw.githubusercontent.com/stamparm/blackbook/master/blackbook.txt
-
-# Scam
+https://raw.githubusercontent.com/Goooler/1024_hosts/master/hosts
+https://raw.githubusercontent.com/AssoEchap/stalkerware-indicators/master/generated/quad9_blocklist.txt
+https://raw.githubusercontent.com/217heidai/adblockfilters/main/rules/adblockhosts.txt
 https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/fake.txt
-https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/hosts/tif-compressed.txt
-https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/gambling.mini.txt
+https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/tif.medium.txt
+https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/pro.plus.txt
+https://filter.futa.gg/hosts_abp.txt
+https://filter.futa.gg/TW165_abp.txt
+https://filter.futa.gg/nofarm_abp.txt
+https://gitlab.com/quidsup/notrack-blocklists/raw/master/notrack-blocklist.txt
+https://gitlab.com/quidsup/notrack-blocklists/raw/master/notrack-malware.txt
 
-# CNAME cloaking
-https://raw.githubusercontent.com/r-a-y/mobile-hosts/master/AdguardCNAME.txt
-https://raw.githubusercontent.com/r-a-y/mobile-hosts/master/EasyPrivacyCNAME.txt
+# Additional enabled allowlist subscriptions on public resolvers
+https://raw.githubusercontent.com/217heidai/adblockfilters/refs/heads/main/rules/white.txt
+
+# Generated Full filter subscribed by the Germany resolver (output of the generator)
+https://oooo.b-cdn.net/blahdns/blahdns_adguardhome.txt
