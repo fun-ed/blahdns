@@ -26,6 +26,16 @@ curl -6 https://ifconfig.co
 
 DoH accepts POST requests only (RFC 8484 wire format); GET requests return 403. DoT is served on port 853.
 
+### DNS response status
+
+BlahDNS applies DNS blocklists and allowlists before resolving uncached queries. The [server architecture](README.md#server-architecture) describes the public request flow.
+
+- A blocked A or AAAA query can return `0.0.0.0` or `::`.
+- NXDOMAIN means a queried name does not exist. NOERROR with an empty answer can mean the requested record type does not exist.
+- SERVFAIL indicates an unsuccessful resolution or validation, including DNSSEC validation failure.
+
+### Connectivity tests
+
 ```
 // DNS port randomness check
 dig +short porttest.dns-oarc.net TXT

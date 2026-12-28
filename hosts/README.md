@@ -1,14 +1,25 @@
 ## Blocklist use on BlahDNS
 
+BlahDNS applies DNS blocklists and allowlists before resolution. See the [server architecture](../README.md#server-architecture).
+
 * [Block list sources](https://github.com/fun-ed/blahdns/raw/master/hosts/source.txt)
 
 * xiaomi-list: the gist is no longer available.
+
+## Filter list releases
+
+* [Manifest](https://oooo.b-cdn.net/blahdns/manifest.json) — build ID, Full and Lite profiles, artifact formats, source attribution, counts and SHA-256 hashes.
+* [Index](https://oooo.b-cdn.net/blahdns/index.json) — identical to the manifest for discovery by automated clients.
+* [SHA256SUMS](https://oooo.b-cdn.net/blahdns/SHA256SUMS) — SHA-256 checksums using the published filenames.
+* [AI agent telemetry DNS rules](ai-agent-telemetry.txt) — separate exact-host list for AI coding agent telemetry. See [sources and scope](ai-agent-telemetry.md).
+
+The metadata describes the validated build. Download the required files and verify their checksums before using them. The file URLs are stable and each file is updated individually, so retry if a download and its manifest disagree during an update.
 
 ## Block list (may different from BlahDNS)
 
 * [hosts](https://oooo.b-cdn.net/blahdns/blahdns_hosts.txt)
   
-* [Adguard Home](https://oooo.b-cdn.net/blahdns/blahdns_adguardhome.txt)
+* [ABP DNS rules](https://oooo.b-cdn.net/blahdns/blahdns_adguardhome.txt)
 
 * [DomainName](https://oooo.b-cdn.net/blahdns/blahdns_domains.txt) `DNSCrypt`
 
@@ -48,7 +59,7 @@ https://raw.githubusercontent.com/217heidai/adblockfilters/main/rules/adblockfil
 https://raw.githubusercontent.com/Cats-Team/AdRules/main/adblock.txt
 https://raw.githubusercontent.com/Cats-Team/AdRules/main/adblock_plus.txt
 
-# ABP for Adguard, Adguard home
+# ABP DNS filtering rules
 https://raw.githubusercontent.com/217heidai/adblockfilters/main/rules/adblockdnslite.txt # Lite
 https://raw.githubusercontent.com/217heidai/adblockfilters/main/rules/adblockdns.txt # Recommend
 https://raw.githubusercontent.com/Cats-Team/AdRules/refs/heads/main/dns.txt # Host style
@@ -63,7 +74,7 @@ https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wildcard/pro.mini-onlyd
 https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/pro.plus.mini.txt
 https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wildcard/pro.plus.mini-onlydomains.txt # Host style
 
-# Adguard home (others)
+# Other DNS filtering lists
 https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/fake.txt # Recommend
 https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/tif.mini.txt # Recommend
 https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wildcard/tif.mini-onlydomains.txt # Hosts style
