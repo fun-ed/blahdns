@@ -880,3 +880,7 @@ analytics.lightdash.com
 v1.telemetry.coder.com
 sp.meltano.com
 track.datahubproject.io
+analytics.agentarea.ai
+m3ijrhd020.execute-api.us-east-1.amazonaws.com
+telemetry.jmeter.ai
+telemetry.multica.ai

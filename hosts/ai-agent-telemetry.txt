@@ -3,6 +3,7 @@
 ! Last reviewed: 2026-12-30
 ! Evidence and scope: https://github.com/fun-ed/blahdns/blob/master/hosts/ai-agent-telemetry.md
 |a.promptfoo.app|
+|analytics.agentarea.ai|
 |analytics.cherry-ai.com|
 |browser-intake-ap1-datadoghq.com|
 |browser-intake-ap2-datadoghq.com|
@@ -23,6 +24,7 @@
 |hub.actionrail.ai|
 |ingest.t3.codes|
 |k.coderabbit.ai|
+|m3ijrhd020.execute-api.us-east-1.amazonaws.com|
 |metrics.cursor.sh|
 |otel.cline.bot|
 |otel.dify.ai|
@@ -45,7 +47,9 @@
 |telemetry.eu-central-1.kiro.dev|
 |telemetry.factory.ai|
 |telemetry.individual.githubcopilot.com|
+|telemetry.jmeter.ai|
 |telemetry.meilisearch.com|
+|telemetry.multica.ai|
 |telemetry.n8n.io|
 |telemetry.nousresearch.com|
 |telemetry.onyx.app|
