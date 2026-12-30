@@ -849,3 +849,5 @@ config.mlflow-telemetry.io
 t.bentoml.com
 t.explodinggradients.com
 telemetry.composio.dev
+howdy.tensorzero.com
+stats.vllm.ai

@@ -16,6 +16,7 @@
 |data.charm.land|
 |evs.grdt.augmentcode.com|
 |gb4w8c3ygj-default-sea.rum.aliyuncs.com|
+|howdy.tensorzero.com|
 |http-intake.logs.us5.datadoghq.com|
 |ingest.t3.codes|
 |k.coderabbit.ai|
@@ -25,6 +26,7 @@
 |prod.us-east-1.telemetry.desktop.kiro.dev|
 |prod.us-east-1.telemetry.kiro.aws.dev|
 |r.promptfoo.app|
+|stats.vllm.ai|
 |t.bentoml.com|
 |t.explodinggradients.com|
 |telemetry-logs.kimi.com|
