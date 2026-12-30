@@ -61,6 +61,7 @@ The list contains exact ABP DNS rules (`|hostname|`) for reviewed product teleme
 | Agent of Empires | `telemetry.agent-of-empires.com` | [Upstream evidence](https://github.com/agent-of-empires/agent-of-empires/blob/main/src/telemetry/mod.rs), Opt-in usage reporting; bounded send and retry. |
 | Onyx | `telemetry.onyx.app` | [Upstream evidence](https://github.com/onyx-dot-app/onyx/blob/c6a758db/backend/onyx/utils/telemetry.py), Telemetry POST destination, five-second timeout and opt-out. |
 | Meilisearch | `telemetry.meilisearch.com` | [Upstream evidence](https://specs.meilisearch.dev/specifications/text/0034-telemetry-policies.html), Server usage analytics and aggregated search statistics. |
+| ActionRail | `hub.actionrail.ai` | [Official anonymous telemetry documentation](https://actionrail.ai/docs/security/telemetry/), SDK and Console usage events; isolated from enforcement and audit delivery. |
 
 Datadog's broader service-domain blocking uses suffix rules in the live generator's ABP source. The repository's general `blacklist.txt` lists the Datadog apexes as bare FQDNs, which provides no descendant coverage for exact-domain consumers. See the [filter list formats and subscriptions](README.md) for suffix-capable Full and Lite ABP artifacts. This exact-host subscription includes documented Claude Code and Claude Desktop Datadog destinations, including regional browser intake hosts; shared logging and error reporting for other applications may also be affected.
 

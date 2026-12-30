@@ -19,6 +19,7 @@
 |gb4w8c3ygj-default-sea.rum.aliyuncs.com|
 |howdy.tensorzero.com|
 |http-intake.logs.us5.datadoghq.com|
+|hub.actionrail.ai|
 |ingest.t3.codes|
 |k.coderabbit.ai|
 |metrics.cursor.sh|

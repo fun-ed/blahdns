@@ -872,3 +872,4 @@ telemetry.discode.chat
 telemetry.eden.ideaplexa.com
 telemetry.meilisearch.com
 telemetry.onyx.app
+hub.actionrail.ai
