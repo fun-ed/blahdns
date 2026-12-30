@@ -845,3 +845,7 @@ p3a-json.brave.com
 r.promptfoo.app
 telemetry.crewai.com
 usage-ping.brave.com
+config.mlflow-telemetry.io
+t.bentoml.com
+t.explodinggradients.com
+telemetry.composio.dev

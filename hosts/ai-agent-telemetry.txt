@@ -11,6 +11,7 @@
 |browser-intake-ddog-gov.com|
 |browser-intake-us3-datadoghq.com|
 |browser-intake-us5-datadoghq.com|
+|config.mlflow-telemetry.io|
 |copilot-telemetry.githubusercontent.com|
 |data.charm.land|
 |evs.grdt.augmentcode.com|
@@ -24,7 +25,10 @@
 |prod.us-east-1.telemetry.desktop.kiro.dev|
 |prod.us-east-1.telemetry.kiro.aws.dev|
 |r.promptfoo.app|
+|t.bentoml.com|
+|t.explodinggradients.com|
 |telemetry-logs.kimi.com|
+|telemetry.composio.dev|
 |telemetry.crewai.com|
 |telemetry.eu-central-1.kiro.dev|
 |telemetry.factory.ai|
