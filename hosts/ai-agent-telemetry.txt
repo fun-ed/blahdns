@@ -61,6 +61,8 @@
 |telemetry.qdrant.io|
 |telemetry.railgrid.ai|
 |telemetry.riftor.dev|
+|telemetry.rsrs.rs|
+|telemetry.session-orchestrator.com|
 |telemetry.simstudio.ai|
 |telemetry.sparkrun.dev|
 |telemetry.spiceai.io|

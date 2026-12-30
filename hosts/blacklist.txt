@@ -896,3 +896,5 @@ telemetry.swarms.world
 telemetry.cyanheads.com
 telemetry.revaluator.ai
 telemetry.riftor.dev
+telemetry.rsrs.rs
+telemetry.session-orchestrator.com
