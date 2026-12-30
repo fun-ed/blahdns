@@ -25,7 +25,7 @@ The list contains exact ABP DNS rules (`|hostname|`) for reviewed product teleme
 | Cherry Studio | `analytics.cherry-ai.com` | [Upstream analytics configuration](https://github.com/CherryHQ/cherry-studio/blob/main/src/main/services/analytics/config.ts). |
 | T3 Code | `ingest.t3.codes` | [Upstream analytics service](https://github.com/pingdotgg/t3code/blob/main/apps/server/src/telemetry/AnalyticsService.ts). |
 
-Datadog's broader service-domain blocking is an operator policy in the general blacklist. This exact-host subscription includes only the two documented Claude Code Datadog destinations; shared logging and error reporting for other applications may also be affected.
+Datadog's broader service-domain blocking uses suffix rules in the live generator's ABP source. The repository's general `blacklist.txt` lists the Datadog apexes as bare FQDNs, which provides no descendant coverage for exact-domain consumers. See the [filter list formats and subscriptions](README.md) for suffix-capable Full and Lite ABP artifacts. This exact-host subscription includes only the two documented Claude Code Datadog destinations; shared logging and error reporting for other applications may also be affected.
 
 ## Reviewed products and limitations
 

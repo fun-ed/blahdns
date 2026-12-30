@@ -15,6 +15,8 @@ BlahDNS applies DNS blocklists and allowlists before resolution. See the [server
 
 The metadata describes the validated build. Download the required files and verify their checksums before using them. The file URLs are stable and each file is updated individually, so retry if a download and its manifest disagree during an update.
 
+The repository's `blacklist.txt` contains one FQDN per line. Consumers that interpret it as an exact-domain list block only the listed names. The general Datadog policy uses suffix rules for `datadoghq.com`, `datadoghq.eu`, `datadoghq-browser-agent.com`, and `ddog-gov.com` in the live generator's ABP source. These rules cover each apex and its descendants. Use the published Full or Lite ABP artifacts for suffix coverage and verify that the current release contains the rules before subscribing. The repository's AI agent telemetry list remains an exact-host subscription.
+
 ## Block list (may different from BlahDNS)
 
 * [hosts](https://oooo.b-cdn.net/blahdns/blahdns_hosts.txt)
