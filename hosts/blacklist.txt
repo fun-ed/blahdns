@@ -891,3 +891,4 @@ telemetry.railgrid.ai
 telemetry.sparkrun.dev
 telemetry.spiceai.io
 telemetry.superlinked.com
+telemetry.gentlemanprogramming.com

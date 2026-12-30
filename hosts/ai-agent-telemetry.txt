@@ -48,6 +48,7 @@
 |telemetry.eden.ideaplexa.com|
 |telemetry.eu-central-1.kiro.dev|
 |telemetry.factory.ai|
+|telemetry.gentlemanprogramming.com|
 |telemetry.individual.githubcopilot.com|
 |telemetry.jmeter.ai|
 |telemetry.kodus.io|
