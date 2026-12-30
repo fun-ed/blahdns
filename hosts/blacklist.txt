@@ -860,3 +860,10 @@ t.comfy.org
 telemetry.qdrant.io
 telemetry.simstudio.ai
 telemetry.weaviate.io
+
+# Data and ML workflow telemetry
+fishtownanalytics.sinter-collect.com
+p.vx.dbt.com
+sens-o-matic.prefect.io
+telemetry.dagster.io
+telemetry.scalevector.ai
