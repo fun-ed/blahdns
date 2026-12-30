@@ -895,3 +895,4 @@ telemetry.gentlemanprogramming.com
 telemetry.swarms.world
 telemetry.cyanheads.com
 telemetry.revaluator.ai
+telemetry.riftor.dev

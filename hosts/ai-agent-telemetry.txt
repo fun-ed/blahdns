@@ -60,6 +60,7 @@
 |telemetry.onyx.app|
 |telemetry.qdrant.io|
 |telemetry.railgrid.ai|
+|telemetry.riftor.dev|
 |telemetry.simstudio.ai|
 |telemetry.sparkrun.dev|
 |telemetry.spiceai.io|
