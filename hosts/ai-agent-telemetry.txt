@@ -63,6 +63,7 @@
 |telemetry.sparkrun.dev|
 |telemetry.spiceai.io|
 |telemetry.superlinked.com|
+|telemetry.swarms.world|
 |telemetry.us-east-1.kiro.dev|
 |telemetry.us-gov-east-1.kiro.dev|
 |telemetry.us-gov-west-1.kiro.dev|
