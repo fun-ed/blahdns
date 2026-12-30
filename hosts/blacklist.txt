@@ -893,3 +893,5 @@ telemetry.spiceai.io
 telemetry.superlinked.com
 telemetry.gentlemanprogramming.com
 telemetry.swarms.world
+telemetry.cyanheads.com
+telemetry.revaluator.ai

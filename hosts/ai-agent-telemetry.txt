@@ -44,6 +44,7 @@
 |telemetry.composio.dev|
 |telemetry.copilotkit.ai|
 |telemetry.crewai.com|
+|telemetry.cyanheads.com|
 |telemetry.discode.chat|
 |telemetry.eden.ideaplexa.com|
 |telemetry.eu-central-1.kiro.dev|
