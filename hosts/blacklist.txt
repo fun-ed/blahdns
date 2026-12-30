@@ -874,3 +874,7 @@ telemetry.meilisearch.com
 telemetry.onyx.app
 hub.actionrail.ai
 danbmedefzavzlslreyxjgcjwlf.dataplane.rudderstack.com
+
+# Developer and data workflow telemetry
+analytics.lightdash.com
+v1.telemetry.coder.com
