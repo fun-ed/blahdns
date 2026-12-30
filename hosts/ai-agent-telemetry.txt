@@ -10,6 +10,7 @@
 |http-intake.logs.us5.datadoghq.com|
 |ingest.t3.codes|
 |metrics.cursor.sh|
+|otel.cline.bot|
 |prod.eu-central-1.telemetry.desktop.kiro.dev|
 |prod.us-east-1.telemetry.desktop.kiro.dev|
 |prod.us-east-1.telemetry.kiro.aws.dev|

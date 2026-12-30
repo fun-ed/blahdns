@@ -24,6 +24,7 @@ The list contains exact ABP DNS rules (`|hostname|`) for reviewed product teleme
 | Claude Code | `browser-intake-us5-datadoghq.com` | Same official network requirements, optional operational error reporting; shared Datadog endpoint. |
 | Cherry Studio | `analytics.cherry-ai.com` | [Upstream analytics configuration](https://github.com/CherryHQ/cherry-studio/blob/main/src/main/services/analytics/config.ts). |
 | T3 Code | `ingest.t3.codes` | [Upstream analytics service](https://github.com/pingdotgg/t3code/blob/main/apps/server/src/telemetry/AnalyticsService.ts). |
+| Cline | `otel.cline.bot` | [Versioned OpenTelemetry report](https://github.com/cline/cline/issues/8348), metrics and logs observed in VS Code extension 3.40.1. Runtime exporter overrides were added in 3.49.0. Blocking this default destination may affect Cline diagnostics or organization monitoring. |
 
 Datadog's broader service-domain blocking uses suffix rules in the live generator's ABP source. The repository's general `blacklist.txt` lists the Datadog apexes as bare FQDNs, which provides no descendant coverage for exact-domain consumers. See the [filter list formats and subscriptions](README.md) for suffix-capable Full and Lite ABP artifacts. This exact-host subscription includes only the two documented Claude Code Datadog destinations; shared logging and error reporting for other applications may also be affected.
 
