@@ -898,3 +898,5 @@ telemetry.revaluator.ai
 telemetry.riftor.dev
 telemetry.rsrs.rs
 telemetry.session-orchestrator.com
+telemetry.agent-relay.dev
+telemetry.rapidmlx.com

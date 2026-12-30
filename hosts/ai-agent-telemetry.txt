@@ -40,6 +40,7 @@
 |t.explodinggradients.com|
 |telemetry-logs.kimi.com|
 |telemetry.agent-of-empires.com|
+|telemetry.agent-relay.dev|
 |telemetry.caura.ai|
 |telemetry.composio.dev|
 |telemetry.copilotkit.ai|
@@ -60,6 +61,7 @@
 |telemetry.onyx.app|
 |telemetry.qdrant.io|
 |telemetry.railgrid.ai|
+|telemetry.rapidmlx.com|
 |telemetry.riftor.dev|
 |telemetry.rsrs.rs|
 |telemetry.session-orchestrator.com|
