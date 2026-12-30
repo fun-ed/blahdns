@@ -884,3 +884,6 @@ analytics.agentarea.ai
 m3ijrhd020.execute-api.us-east-1.amazonaws.com
 telemetry.jmeter.ai
 telemetry.multica.ai
+telemetry.caura.ai
+telemetry.copilotkit.ai
+telemetry.kodus.io

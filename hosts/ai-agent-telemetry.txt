@@ -40,7 +40,9 @@
 |t.explodinggradients.com|
 |telemetry-logs.kimi.com|
 |telemetry.agent-of-empires.com|
+|telemetry.caura.ai|
 |telemetry.composio.dev|
+|telemetry.copilotkit.ai|
 |telemetry.crewai.com|
 |telemetry.discode.chat|
 |telemetry.eden.ideaplexa.com|
@@ -48,6 +50,7 @@
 |telemetry.factory.ai|
 |telemetry.individual.githubcopilot.com|
 |telemetry.jmeter.ai|
+|telemetry.kodus.io|
 |telemetry.meilisearch.com|
 |telemetry.multica.ai|
 |telemetry.n8n.io|
