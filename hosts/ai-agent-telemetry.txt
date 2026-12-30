@@ -40,3 +40,4 @@
 |telemetry.us-east-1.kiro.dev|
 |telemetry.us-gov-east-1.kiro.dev|
 |telemetry.us-gov-west-1.kiro.dev|
+|usage-stats.ray.io|
