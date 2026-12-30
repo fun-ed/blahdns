@@ -56,6 +56,11 @@ The list contains exact ABP DNS rules (`|hostname|`) for reviewed product teleme
 | Weaviate | `telemetry.weaviate.io` | [Upstream evidence](https://docs.weaviate.io/deploy/configuration/telemetry), Default usage reports at startup, daily and shutdown. |
 | Comfy CLI | `t.comfy.org` | [Upstream evidence](https://github.com/Comfy-Org/comfy-cli/pull/461), Merged CLI usage and generation event tracking; separate from core ComfyUI. |
 | Warp | `warpianwzlfqdq.dataplane.rudderstack.com` | [Observed connection attempts](https://github.com/warpdotdev/warp/issues/5640) and [vendor privacy documentation](https://docs.warp.dev/support-and-community/privacy-and-security/privacy/), RudderStack analytics; scope based on observed client and vendor provider disclosure. |
+| Discode | `telemetry.discode.chat` | [Upstream evidence](https://github.com/siisee11/discode/commit/4fc9483384201691f27477ca1bb9ede633d3e37a), Opt-in CLI usage events; 250 ms timeout. |
+| Eden | `telemetry.eden.ideaplexa.com` | [Upstream evidence](https://github.com/moinulmoin/eden/pull/52), Merged CLI command analytics; silent failure and one-second deadline. |
+| Agent of Empires | `telemetry.agent-of-empires.com` | [Upstream evidence](https://github.com/agent-of-empires/agent-of-empires/blob/main/src/telemetry/mod.rs), Opt-in usage reporting; bounded send and retry. |
+| Onyx | `telemetry.onyx.app` | [Upstream evidence](https://github.com/onyx-dot-app/onyx/blob/c6a758db/backend/onyx/utils/telemetry.py), Telemetry POST destination, five-second timeout and opt-out. |
+| Meilisearch | `telemetry.meilisearch.com` | [Upstream evidence](https://specs.meilisearch.dev/specifications/text/0034-telemetry-policies.html), Server usage analytics and aggregated search statistics. |
 
 Datadog's broader service-domain blocking uses suffix rules in the live generator's ABP source. The repository's general `blacklist.txt` lists the Datadog apexes as bare FQDNs, which provides no descendant coverage for exact-domain consumers. See the [filter list formats and subscriptions](README.md) for suffix-capable Full and Lite ABP artifacts. This exact-host subscription includes documented Claude Code and Claude Desktop Datadog destinations, including regional browser intake hosts; shared logging and error reporting for other applications may also be affected.
 

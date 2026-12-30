@@ -867,3 +867,8 @@ p.vx.dbt.com
 sens-o-matic.prefect.io
 telemetry.dagster.io
 telemetry.scalevector.ai
+telemetry.agent-of-empires.com
+telemetry.discode.chat
+telemetry.eden.ideaplexa.com
+telemetry.meilisearch.com
+telemetry.onyx.app
