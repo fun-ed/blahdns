@@ -370,7 +370,6 @@ sentry-tw.line-apps.com
 # legy-jp-addr.line.naver.jp
 # gw.line.naver.jp # will break line pay, line points
 # nelo2-col.linecorp.com # break line message loading
-crs-event.line.me
 ingress-public.brown.line-apps.com
 torimochi.line-apps.com
 uts-front.line-apps.com
@@ -812,3 +811,19 @@ prod-apne1-jamf-jpt-configs.s3.amazonaws.com
 shared-jamf-jpt-generic-packages.s3.amazonaws.com
 a3bwx220ks5p1x-ats.iot.ap-northeast-1.amazonaws.com
 jamfcloud.com
+
+# Datadog service domains and approved AI telemetry
+datadoghq.com
+datadoghq.eu
+datadoghq-browser-agent.com
+ddog-gov.com
+browser-intake-us5-datadoghq.com
+analytics.cherry-ai.com
+ingest.t3.codes
+config.omnigent-telemetry.io
+config-staging.omnigent-telemetry.io
+collector.github.com
+default.exp-tas.com
+us.i.posthog.com
+copilot-telemetry.githubusercontent.com
+statsig.anthropic.com

@@ -1,8 +1,8 @@
 # AI agent telemetry blocklist
 
-[Subscribe to AI agent telemetry DNS rules](https://raw.githubusercontent.com/fun-ed/blahdns/master/hosts/ai-agent-telemetry.txt). Last review: 2026-12-29.
+[Subscribe to AI agent telemetry DNS rules](https://raw.githubusercontent.com/fun-ed/blahdns/master/hosts/ai-agent-telemetry.txt). Last review: 2026-12-30.
 
-The list contains exact ABP DNS rules (`|hostname|`) for independently reviewed product telemetry, usage analytics, metrics and crash reporting hosts used by AI coding agents, IDE extensions, desktop applications and CLIs. Each hostname has a public evidence reference. A DNS rule applies to the whole hostname. Blocking telemetry can disable diagnostics, usage reporting or support features, and may cause retries. Application behavior under blocking has not been tested across every client release.
+The list contains exact ABP DNS rules (`|hostname|`) for reviewed product telemetry, usage analytics, metrics and crash reporting hosts used by AI coding agents, IDE extensions, desktop applications and CLIs. Each hostname has a public evidence reference. A DNS rule applies to the whole hostname. Blocking telemetry can disable diagnostics, usage reporting or support features, and may cause retries. Application behavior under blocking has not been tested across every client release.
 
 ## Included hosts
 
@@ -20,6 +20,12 @@ The list contains exact ABP DNS rules (`|hostname|`) for independently reviewed 
 | Copilot Individual CLI / IDE | `telemetry.individual.githubcopilot.com` | [2026 CLI capture, v1.0.24](https://sperixlabs.org/post/2026/04/what-leaves-your-workstation-when-you-use-an-llm-coding-cli/) and [November sandbox observation](https://github.com/steven-zhc/lingtai/issues/1301), Application Insights usage telemetry |
 | Cursor IDE | `metrics.cursor.sh` | [Versioned forum observation](https://forum.cursor.com/t/cursor-connects-to-multiple-undocumented-domains/162860), 3.7.21/3.8.22, error/crash reporting and session heartbeat; purpose attributed to the forum response, not an official network specification |
 | Crush CLI | `data.charm.land` | [Pinned upstream event transport](https://github.com/charmbracelet/crush/blob/821cc621a1c2eb18338b85b8dccffa68d9a2193c/internal/event/event.go), PostHog usage/error events; [opt-out documentation](https://github.com/charmbracelet/crush/blob/main/docs/advanced/06-metrics.md) |
+| Claude Code | `http-intake.logs.us5.datadoghq.com` | [Official network requirements](https://code.claude.com/docs/en/network-config#network-access-requirements), optional operational telemetry; shared Datadog endpoint may affect other clients. |
+| Claude Code | `browser-intake-us5-datadoghq.com` | Same official network requirements, optional operational error reporting; shared Datadog endpoint. |
+| Cherry Studio | `analytics.cherry-ai.com` | [Upstream analytics configuration](https://github.com/CherryHQ/cherry-studio/blob/main/src/main/services/analytics/config.ts). |
+| T3 Code | `ingest.t3.codes` | [Upstream analytics service](https://github.com/pingdotgg/t3code/blob/main/apps/server/src/telemetry/AnalyticsService.ts). |
+
+Datadog's broader service-domain blocking is an operator policy in the general blacklist. This exact-host subscription includes only the two documented Claude Code Datadog destinations; shared logging and error reporting for other applications may also be affected.
 
 ## Reviewed products and limitations
 

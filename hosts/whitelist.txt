@@ -64,6 +64,7 @@ www.geojs.io
 pixeldrain.com
 
 # LINE
+crs-event.line.me
 gw.line.naver.jp # will break line pay, line points
 nelo2-col.linecorp.com # break line message loading
 today.line.me.edgekey.net # Line Today
