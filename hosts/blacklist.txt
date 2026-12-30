@@ -878,3 +878,5 @@ danbmedefzavzlslreyxjgcjwlf.dataplane.rudderstack.com
 # Developer and data workflow telemetry
 analytics.lightdash.com
 v1.telemetry.coder.com
+sp.meltano.com
+track.datahubproject.io
