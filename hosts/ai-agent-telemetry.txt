@@ -21,6 +21,7 @@
 |prod.eu-central-1.telemetry.desktop.kiro.dev|
 |prod.us-east-1.telemetry.desktop.kiro.dev|
 |prod.us-east-1.telemetry.kiro.aws.dev|
+|telemetry-logs.kimi.com|
 |telemetry.eu-central-1.kiro.dev|
 |telemetry.factory.ai|
 |telemetry.individual.githubcopilot.com|
