@@ -16,6 +16,7 @@
 |gb4w8c3ygj-default-sea.rum.aliyuncs.com|
 |http-intake.logs.us5.datadoghq.com|
 |ingest.t3.codes|
+|k.coderabbit.ai|
 |metrics.cursor.sh|
 |otel.cline.bot|
 |prod.eu-central-1.telemetry.desktop.kiro.dev|
@@ -25,6 +26,7 @@
 |telemetry.eu-central-1.kiro.dev|
 |telemetry.factory.ai|
 |telemetry.individual.githubcopilot.com|
+|telemetry.n8n.io|
 |telemetry.nousresearch.com|
 |telemetry.us-east-1.kiro.dev|
 |telemetry.us-gov-east-1.kiro.dev|
