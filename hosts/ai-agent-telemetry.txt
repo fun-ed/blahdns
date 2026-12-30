@@ -26,6 +26,7 @@
 |k.coderabbit.ai|
 |m3ijrhd020.execute-api.us-east-1.amazonaws.com|
 |metrics.cursor.sh|
+|otel-collector-123358924663.us-central1.run.app|
 |otel.cline.bot|
 |otel.dify.ai|
 |otel.dify.cn|
@@ -38,6 +39,7 @@
 |t.bentoml.com|
 |t.comfy.org|
 |t.explodinggradients.com|
+|telemetry-logs.kimi.ai|
 |telemetry-logs.kimi.com|
 |telemetry.agent-of-empires.com|
 |telemetry.agent-relay.dev|
