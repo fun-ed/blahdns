@@ -25,6 +25,7 @@
 |telemetry.eu-central-1.kiro.dev|
 |telemetry.factory.ai|
 |telemetry.individual.githubcopilot.com|
+|telemetry.nousresearch.com|
 |telemetry.us-east-1.kiro.dev|
 |telemetry.us-gov-east-1.kiro.dev|
 |telemetry.us-gov-west-1.kiro.dev|

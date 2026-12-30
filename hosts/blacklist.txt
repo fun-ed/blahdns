@@ -837,3 +837,4 @@ browser-intake-ddog-gov.com
 browser-intake-us3-datadoghq.com
 gb4w8c3ygj-default-sea.rum.aliyuncs.com
 telemetry-logs.kimi.com
+telemetry.nousresearch.com
