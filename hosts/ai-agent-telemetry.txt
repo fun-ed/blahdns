@@ -16,6 +16,8 @@
 |copilot-telemetry.githubusercontent.com|
 |danbmedefzavzlslreyxjgcjwlf.dataplane.rudderstack.com|
 |data.charm.land|
+|data.hailuo.ai|
+|data.hailuoai.com|
 |edge.openspec.dev|
 |evs.grdt.augmentcode.com|
 |gb4w8c3ygj-default-sea.rum.aliyuncs.com|

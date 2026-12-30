@@ -902,3 +902,5 @@ telemetry.agent-relay.dev
 telemetry.rapidmlx.com
 otel-collector-123358924663.us-central1.run.app
 telemetry-logs.kimi.ai
+data.hailuo.ai
+data.hailuoai.com
