@@ -828,3 +828,4 @@ us.i.posthog.com
 copilot-telemetry.githubusercontent.com
 statsig.anthropic.com
 otel.cline.bot
+telemetry.factory.ai
