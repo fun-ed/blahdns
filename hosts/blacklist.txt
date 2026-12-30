@@ -840,3 +840,8 @@ telemetry-logs.kimi.com
 telemetry.nousresearch.com
 k.coderabbit.ai
 telemetry.n8n.io
+a.promptfoo.app
+p3a-json.brave.com
+r.promptfoo.app
+telemetry.crewai.com
+usage-ping.brave.com

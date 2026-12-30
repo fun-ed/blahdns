@@ -37,6 +37,9 @@ The list contains exact ABP DNS rules (`|hostname|`) for reviewed product teleme
 | Hermes Agent | `telemetry.nousresearch.com` | [Pinned shared metrics configuration](https://github.com/NousResearch/hermes-agent/blob/a39b00bf378f0a9ca6e8e8ba27af4ca4bf8cd86d/hermes_cli/observability/shared_metrics_send_config.py), default destination for opted-in metrics uploads. |
 | n8n | `telemetry.n8n.io` | [Pinned diagnostics configuration](https://github.com/n8n-io/n8n/blob/64079ad98c067098eb6473ecbf7a0da6a69ceda0/packages/%40n8n/config/src/configs/diagnostics.config.ts), default frontend/backend diagnostics endpoint. |
 | CodeRabbit IDE | `k.coderabbit.ai` | [Official IDE privacy documentation](https://docs.coderabbit.ai/ide/privacy.md), default usage telemetry and feedback survey host; blocking may interrupt feedback. |
+| CrewAI | `telemetry.crewai.com` | [1.15.1 telemetry exporter](https://github.com/crewAIInc/crewAI/blob/1.15.1/lib/crewai/src/crewai/telemetry/telemetry.py), usage spans; older releases reported connection delays. |
+| Promptfoo | `a.promptfoo.app` | [0.123.1 constants](https://github.com/promptfoo/promptfoo/blob/0.123.1/src/constants.ts), PostHog event destination. |
+| Promptfoo | `r.promptfoo.app` | [0.123.1 telemetry implementation](https://github.com/promptfoo/promptfoo/blob/0.123.1/src/telemetry.ts), event metadata. |
 
 Datadog's broader service-domain blocking uses suffix rules in the live generator's ABP source. The repository's general `blacklist.txt` lists the Datadog apexes as bare FQDNs, which provides no descendant coverage for exact-domain consumers. See the [filter list formats and subscriptions](README.md) for suffix-capable Full and Lite ABP artifacts. This exact-host subscription includes documented Claude Code and Claude Desktop Datadog destinations, including regional browser intake hosts; shared logging and error reporting for other applications may also be affected.
 

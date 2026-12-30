@@ -2,6 +2,7 @@
 ! Description: Exact DNS rules for reviewed AI coding agent analytics, telemetry and crash reporting endpoints.
 ! Last reviewed: 2026-12-30
 ! Evidence and scope: https://github.com/fun-ed/blahdns/blob/master/hosts/ai-agent-telemetry.md
+|a.promptfoo.app|
 |analytics.cherry-ai.com|
 |browser-intake-ap1-datadoghq.com|
 |browser-intake-ap2-datadoghq.com|
@@ -22,7 +23,9 @@
 |prod.eu-central-1.telemetry.desktop.kiro.dev|
 |prod.us-east-1.telemetry.desktop.kiro.dev|
 |prod.us-east-1.telemetry.kiro.aws.dev|
+|r.promptfoo.app|
 |telemetry-logs.kimi.com|
+|telemetry.crewai.com|
 |telemetry.eu-central-1.kiro.dev|
 |telemetry.factory.ai|
 |telemetry.individual.githubcopilot.com|
