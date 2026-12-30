@@ -14,6 +14,7 @@
 |config.mlflow-telemetry.io|
 |copilot-telemetry.githubusercontent.com|
 |data.charm.land|
+|edge.openspec.dev|
 |evs.grdt.augmentcode.com|
 |gb4w8c3ygj-default-sea.rum.aliyuncs.com|
 |howdy.tensorzero.com|
@@ -22,12 +23,16 @@
 |k.coderabbit.ai|
 |metrics.cursor.sh|
 |otel.cline.bot|
+|otel.dify.ai|
+|otel.dify.cn|
 |prod.eu-central-1.telemetry.desktop.kiro.dev|
 |prod.us-east-1.telemetry.desktop.kiro.dev|
 |prod.us-east-1.telemetry.kiro.aws.dev|
 |r.promptfoo.app|
 |stats.vllm.ai|
+|t.airi.build|
 |t.bentoml.com|
+|t.comfy.org|
 |t.explodinggradients.com|
 |telemetry-logs.kimi.com|
 |telemetry.composio.dev|
@@ -37,7 +42,10 @@
 |telemetry.individual.githubcopilot.com|
 |telemetry.n8n.io|
 |telemetry.nousresearch.com|
+|telemetry.qdrant.io|
+|telemetry.simstudio.ai|
 |telemetry.us-east-1.kiro.dev|
 |telemetry.us-gov-east-1.kiro.dev|
 |telemetry.us-gov-west-1.kiro.dev|
+|telemetry.weaviate.io|
 |usage-stats.ray.io|

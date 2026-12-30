@@ -852,3 +852,11 @@ telemetry.composio.dev
 howdy.tensorzero.com
 stats.vllm.ai
 usage-stats.ray.io
+edge.openspec.dev
+otel.dify.ai
+otel.dify.cn
+t.airi.build
+t.comfy.org
+telemetry.qdrant.io
+telemetry.simstudio.ai
+telemetry.weaviate.io
