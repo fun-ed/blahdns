@@ -55,6 +55,7 @@ The list contains exact ABP DNS rules (`|hostname|`) for reviewed product teleme
 | Qdrant | `telemetry.qdrant.io` | [Upstream evidence](https://github.com/qdrant/qdrant/issues/7974), Self-hosted 1.16.3 usage reporting; periodic errors possible when blocked. |
 | Weaviate | `telemetry.weaviate.io` | [Upstream evidence](https://docs.weaviate.io/deploy/configuration/telemetry), Default usage reports at startup, daily and shutdown. |
 | Comfy CLI | `t.comfy.org` | [Upstream evidence](https://github.com/Comfy-Org/comfy-cli/pull/461), Merged CLI usage and generation event tracking; separate from core ComfyUI. |
+| Warp | `warpianwzlfqdq.dataplane.rudderstack.com` | [Observed connection attempts](https://github.com/warpdotdev/warp/issues/5640) and [vendor privacy documentation](https://docs.warp.dev/support-and-community/privacy-and-security/privacy/), RudderStack analytics; scope based on observed client and vendor provider disclosure. |
 
 Datadog's broader service-domain blocking uses suffix rules in the live generator's ABP source. The repository's general `blacklist.txt` lists the Datadog apexes as bare FQDNs, which provides no descendant coverage for exact-domain consumers. See the [filter list formats and subscriptions](README.md) for suffix-capable Full and Lite ABP artifacts. This exact-host subscription includes documented Claude Code and Claude Desktop Datadog destinations, including regional browser intake hosts; shared logging and error reporting for other applications may also be affected.
 
