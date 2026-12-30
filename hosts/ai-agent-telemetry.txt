@@ -13,6 +13,7 @@
 |browser-intake-us5-datadoghq.com|
 |config.mlflow-telemetry.io|
 |copilot-telemetry.githubusercontent.com|
+|danbmedefzavzlslreyxjgcjwlf.dataplane.rudderstack.com|
 |data.charm.land|
 |edge.openspec.dev|
 |evs.grdt.augmentcode.com|
