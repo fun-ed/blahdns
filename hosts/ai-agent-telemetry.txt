@@ -57,7 +57,11 @@
 |telemetry.nousresearch.com|
 |telemetry.onyx.app|
 |telemetry.qdrant.io|
+|telemetry.railgrid.ai|
 |telemetry.simstudio.ai|
+|telemetry.sparkrun.dev|
+|telemetry.spiceai.io|
+|telemetry.superlinked.com|
 |telemetry.us-east-1.kiro.dev|
 |telemetry.us-gov-east-1.kiro.dev|
 |telemetry.us-gov-west-1.kiro.dev|
