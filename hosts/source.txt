@@ -13,11 +13,12 @@ https://raw.githubusercontent.com/r-a-y/mobile-hosts/master/EasyPrivacyCNAME.txt
 https://raw.githubusercontent.com/r-a-y/mobile-hosts/master/AdguardCNAME.txt
 https://raw.githubusercontent.com/StevenBlack/hosts/master/alternates/fakenews-gambling/hosts
 https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/BanProgramAD.list
-https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/tif.mini.txt
+https://gitlab.com/hagezi/mirror/-/raw/main/dns-blocklists/adblock/tif.mini.txt
+https://gitlab.com/hagezi/mirror/-/raw/main/dns-blocklists/adblock/gambling.mini.txt
 https://codeberg.org/jcoscia/evasive-ads-blocklist/raw/branch/main/adcash.txt
 
 # Generator blocklists: Lite only
-https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/light-onlydomains.txt
+https://gitlab.com/hagezi/mirror/-/raw/main/dns-blocklists/wildcard/light-onlydomains.txt
 
 # Generator allowlists: Full and Lite
 https://raw.githubusercontent.com/neodevpro/neodevhost/master/ownallowlist
