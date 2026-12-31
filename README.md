@@ -38,7 +38,7 @@ Config: [HERE for more details](https://github.com/fun-ed/blahdns/tree/master/se
 
 ## Server architecture
 
-Both public resolvers (Germany and Singapore) use the following request flow. The filtering layer applies blocklists and allowlists before forwarding queries for resolution and validation.
+Both public resolvers (Germany and Singapore) use the following request flow. The filtering layer applies blocklists and allowlists before forwarding queries for resolution and validation. Ordinary queries that enter the security checks use fresh DNS requests that omit client EDNS Client Subnet (ECS).
 
 ```mermaid
 flowchart LR
@@ -53,7 +53,8 @@ flowchart LR
   ED --> F
   F -->|Local block or rewrite| R
   F -->|Pass| P[RouteDNS<br/>query routing and validation]
-  P --> K[Knot Resolver]
+  P -->|Independent reference| K[Knot Resolver]
+  P -->|Security checks| SV[Two security DNS resolvers]
   K -->|Recursive queries and DNSSEC| ICANN[(DNS hierarchy)]
   P --> R
   K --> ON[OpenNIC TLDs]
@@ -67,7 +68,7 @@ flowchart LR
 | | [RouteDNS](https://github.com/folbricht/routedns) | DNS over DTLS on 853/udp |
 | | [encrypted-dns-server](https://github.com/DNSCrypt/encrypted-dns-server) | DNSCrypt v2 on 8443 tcp/udp |
 | Filtering layer | DNS blocklists and allowlists | Filters ads, trackers, malware, and phishing. Blocked A and AAAA queries return `0.0.0.0` and `::`, respectively. Query logging is disabled. See [public list sources](hosts/source.txt). |
-| Query routing | [RouteDNS](https://github.com/folbricht/routedns) | Routes queries and validates responses before returning them. Unresolved errors return SERVFAIL. |
+| Query routing | [RouteDNS](https://github.com/folbricht/routedns) | Checks responses against two security resolvers and an independent recursive reference. Confirmed blocks take precedence. Uncertain security results receive one retry. |
 | Recursive resolver | [Knot Resolver](https://github.com/CZ-NIC/knot-resolver) | Recursive DNS resolution with DNSSEC validation and support for special zones. |
 
 Special zones in the resolver:
@@ -78,7 +79,7 @@ Special zones in the resolver:
 
 The DoT, DoH and DoQ endpoints are also reachable over the [Yggdrasil network](client-conf/yggdrasil.md).
 
-A legitimate DNS negative response may return NXDOMAIN or NODATA. DNSSEC validation failures and unresolved resolution errors return SERVFAIL. See the [FAQ](FAQ.md#dns-response-status) for troubleshooting.
+A legitimate DNS negative response may return NXDOMAIN or NODATA. Normal positive answers can contain different IP addresses because CDNs select regional destinations, even without ECS. The resolver returns the independent recursive answer when the security checks clear it. A positive A response carrying only EDE 18 (Prohibited) qualifies for a narrow consistency exception when all three resolvers agree on one valid direct A record, all authority sections are empty, and the other security resolver clears it without an EDE. DNSSEC validation failures and unresolved security or resolution errors return SERVFAIL. See the [FAQ](FAQ.md#dns-response-status) for troubleshooting.
 
 ## Filter list generation and releases
 

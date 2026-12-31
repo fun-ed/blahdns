@@ -32,7 +32,8 @@ BlahDNS applies DNS blocklists and allowlists before resolving uncached queries.
 
 - A blocked A or AAAA query can return `0.0.0.0` or `::`.
 - NXDOMAIN means a queried name does not exist. NOERROR with an empty answer can mean the requested record type does not exist.
-- SERVFAIL indicates an unsuccessful resolution or validation, including DNSSEC validation failure.
+- SERVFAIL indicates an unsuccessful resolution or validation, including DNSSEC validation failure or security checks that remain indeterminate after a retry.
+- Different valid IP addresses from geographic DNS routing are normal. BlahDNS omits client ECS from the upstream queries used for its security checks. See the [server architecture](README.md#server-architecture) for the positive-answer policy.
 
 ### Connectivity tests
 
