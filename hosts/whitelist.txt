@@ -1385,3 +1385,6 @@ miniapp.bilibili.com
 img2.autoimg.cn
 tianshu.gtimg.cn
 va.huya.com
+
+# Master VIP travel compatibility
+mastervip.com.tw
