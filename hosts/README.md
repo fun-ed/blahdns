@@ -6,6 +6,10 @@ BlahDNS applies DNS blocklists and allowlists before resolution. See the [server
 
 * xiaomi-list: the gist is no longer available.
 
+## Allowlist sources
+
+The [BlahDNS whitelist](whitelist.txt) includes ten individually selected compatibility entries from the [Cats-Team AdRules DNS allowlist](https://github.com/Cats-Team/AdRules/blob/script/mod/rules/dns-allowlist.txt) ([0BSD license](https://github.com/Cats-Team/AdRules/blob/script/LICENSE)). These entries cover reported login, media, mail and app compatibility issues. Both Full and Lite use the curated entries through the custom allowlist inputs. The full upstream allowlist is not subscribed. See the published [Full whitelist](https://oooo.b-cdn.net/blahdns/blahdns_whitelist.txt) and [Lite whitelist](https://oooo.b-cdn.net/blahdns/lite_whitelist.txt) for the currently released rules.
+
 ## Filter list releases
 
 * [Manifest](https://oooo.b-cdn.net/blahdns/manifest.json) — build ID, Full and Lite profiles, artifact formats, source attribution, counts and SHA-256 hashes.

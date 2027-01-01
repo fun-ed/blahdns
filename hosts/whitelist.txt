@@ -1371,3 +1371,17 @@ cdn-content.ampproject.org
 deviceportal.nettvservices.com
 ping.taplytics.com
 mixnews.lv # reported by jockjoint
+
+# Cats-Team AdRules: selected DNS compatibility allowlist (2027-01-01)
+# Source: https://github.com/Cats-Team/AdRules/blob/script/mod/rules/dns-allowlist.txt
+# Upstream license: 0BSD
+id6.me
+da.mmarket.com
+bcsp2p.baidu.com
+api.iplay.163.com
+api-shoulei-ssl.xunlei.com
+pr.nss.netease.com
+miniapp.bilibili.com
+img2.autoimg.cn
+tianshu.gtimg.cn
+va.huya.com
