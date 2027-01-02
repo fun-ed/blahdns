@@ -1388,3 +1388,6 @@ va.huya.com
 
 # Master VIP travel compatibility
 mastervip.com.tw
+
+# Gmail notification links
+notifications.googleapis.com
